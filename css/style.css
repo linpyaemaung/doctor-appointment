@@ -1,0 +1,32 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+.navbar-brand{
+    font-size: 28px;
+    font-weight: 600;
+}
+.nav-item .nav-link{
+    margin:8px 13px;
+}
+.btn-outline-dark a{
+    text-decoration: none;
+    color: #000;
+}
+.btn-outline-dark a:hover{
+    background-color:black;
+    color:#fff;
+}
+.btn-success a{
+    text-decoration: none;
+    color: #fff;
+}
+.btn-signup{
+    background-color:#18786F;
+    border:none;
+    border-radius: 12px;
+}
+.btn-signup a{
+    text-decoration: none;
+    color: #fff;
+}
